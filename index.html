@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coastaq.csv - Ecommerce Marketplace CSV System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #071120;
+      overflow-x: hidden;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .hero-gradient {
+      background: radial-gradient(circle at top left, rgba(0,200,255,0.35), transparent 30%),
+                  radial-gradient(circle at bottom right, rgba(0,255,170,0.20), transparent 30%),
+                  #071120;
+    }
+
+    .floating {
+      animation: float 5s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .glow {
+      box-shadow: 0 0 40px rgba(0, 255, 200, 0.2);
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 40px rgba(0,255,255,0.12);
+    }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-cyan-400 flex items-center justify-center text-black font-bold text-xl">
+          C
+        </div>
+        <h1 class="text-2xl font-bold tracking-wide">Coastaq.csv</h1>
+      </div>
+
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#features" class="hover:text-cyan-300 transition">Features</a>
+        <a href="#dashboard" class="hover:text-cyan-300 transition">Dashboard</a>
+        <a href="#pricing" class="hover:text-cyan-300 transition">Pricing</a>
+        <a href="#contact" class="hover:text-cyan-300 transition">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <button class="px-5 py-2 rounded-xl border border-cyan-400 text-cyan-300 hover:bg-cyan-400 hover:text-black transition">
+          Login
+        </button>
+        <button class="px-5 py-2 rounded-xl bg-cyan-400 text-black font-semibold hover:bg-cyan-300 transition">
+          Start Free
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient min-h-screen flex items-center pt-32">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14 items-center">
+
+      <div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 text-sm text-cyan-300">
+          Ecommerce Marketplace + CSV Automation Platform
+        </div>
+
+        <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight mb-8">
+          Bulk Upload Products Into
+          <span class="text-cyan-400">Coastaq.csv</span>
+          Instantly.
+        </h1>
+
+        <p class="text-slate-300 text-lg leading-relaxed mb-10 max-w-2xl">
+          Coastaq.csv helps ecommerce sellers, suppliers and marketplace vendors upload thousands of products using powerful CSV automation tools for Shopify, WooCommerce and marketplace integrations.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mb-12">
+          <button class="px-8 py-4 rounded-2xl bg-cyan-400 text-black font-bold text-lg hover:bg-cyan-300 transition glow">
+            Launch Dashboard
+          </button>
+
+          <button class="px-8 py-4 rounded-2xl border border-white/20 hover:bg-white/10 transition">
+            Watch Demo
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 max-w-xl">
+          <div>
+            <h3 class="text-3xl font-bold text-cyan-400">10K+</h3>
+            <p class="text-slate-400 text-sm mt-2">Products Imported</p>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold text-cyan-400">99.9%</h3>
+            <p class="text-slate-400 text-sm mt-2">CSV Accuracy</p>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold text-cyan-400">24/7</h3>
+            <p class="text-slate-400 text-sm mt-2">Marketplace Sync</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Preview -->
+      <div class="relative floating">
+        <div class="glass rounded-3xl p-6 glow">
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <h2 class="text-2xl font-bold">CSV Dashboard</h2>
+              <p class="text-slate-400 text-sm mt-1">Marketplace Product Management</p>
+            </div>
+
+            <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center text-cyan-300 text-2xl">
+              ⚡
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 mb-6">
+            <div class="bg-slate-900/60 rounded-2xl p-5">
+              <p class="text-slate-400 text-sm">Uploaded CSV</p>
+              <h3 class="text-3xl font-bold mt-2">1,245</h3>
+            </div>
+
+            <div class="bg-slate-900/60 rounded-2xl p-5">
+              <p class="text-slate-400 text-sm">Published Products</p>
+              <h3 class="text-3xl font-bold mt-2">9,340</h3>
+            </div>
+          </div>
+
+          <div class="bg-slate-900/60 rounded-2xl p-5 mb-4">
+            <div class="flex justify-between mb-3">
+              <span class="text-slate-400">CSV Import Progress</span>
+              <span class="text-cyan-300">92%</span>
+            </div>
+
+            <div class="w-full bg-slate-800 rounded-full h-4 overflow-hidden">
+              <div class="bg-cyan-400 h-4 rounded-full w-[92%]"></div>
+            </div>
+          </div>
+
+          <div class="space-y-4 mt-6">
+            <div class="flex items-center justify-between bg-slate-900/50 p-4 rounded-2xl">
+              <div>
+                <h4 class="font-semibold">Shopify Export</h4>
+                <p class="text-sm text-slate-400">Products converted successfully</p>
+              </div>
+
+              <span class="px-3 py-1 rounded-full bg-green-400/20 text-green-300 text-sm">
+                Completed
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between bg-slate-900/50 p-4 rounded-2xl">
+              <div>
+                <h4 class="font-semibold">WooCommerce Sync</h4>
+                <p class="text-sm text-slate-400">Inventory synchronized</p>
+              </div>
+
+              <span class="px-3 py-1 rounded-full bg-cyan-400/20 text-cyan-300 text-sm">
+                Active
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-20">
+        <h2 class="text-5xl font-bold mb-6">Powerful Marketplace Features</h2>
+        <p class="text-slate-400 text-lg max-w-3xl mx-auto">
+          Automate product uploads, marketplace synchronization and ecommerce inventory management with Coastaq.csv.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">📁</div>
+          <h3 class="text-2xl font-bold mb-4">CSV Upload Engine</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Upload large CSV files instantly and publish thousands of products to your ecommerce marketplace.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">🛒</div>
+          <h3 class="text-2xl font-bold mb-4">Marketplace Publishing</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Publish products directly to Coastaq.csv stores and external ecommerce platforms.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">⚙️</div>
+          <h3 class="text-2xl font-bold mb-4">Smart Product Mapping</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Automatically map supplier fields into ecommerce-ready product structures.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">📦</div>
+          <h3 class="text-2xl font-bold mb-4">Inventory Synchronization</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Keep stock levels updated across stores, vendors and ecommerce systems.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">🚀</div>
+          <h3 class="text-2xl font-bold mb-4">Bulk Product Imports</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Process massive product catalogs with advanced queue processing technology.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">📊</div>
+          <h3 class="text-2xl font-bold mb-4">Analytics Dashboard</h3>
+          <p class="text-slate-400 leading-relaxed">
+            Monitor imports, failed rows, marketplace performance and CSV activity.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard" class="py-28 hero-gradient">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+
+      <div>
+        <h2 class="text-5xl font-bold leading-tight mb-8">
+          Marketplace Vendor Dashboard
+        </h2>
+
+        <p class="text-slate-300 text-lg leading-relaxed mb-10">
+          Manage products, suppliers, imports and inventory from one intelligent ecommerce command center.
+        </p>
+
+        <div class="space-y-6">
+
+          <div class="flex gap-5 items-start">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center text-2xl">
+              ✓
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-semibold mb-2">CSV Validation</h3>
+              <p class="text-slate-400">
+                Automatically detect missing fields, invalid prices and broken product data.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-5 items-start">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center text-2xl">
+              ✓
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-semibold mb-2">Supplier Management</h3>
+              <p class="text-slate-400">
+                Organize supplier feeds and automate marketplace product publishing.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-5 items-start">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-400/20 flex items-center justify-center text-2xl">
+              ✓
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-semibold mb-2">Export Tools</h3>
+              <p class="text-slate-400">
+                Export optimized product feeds for ecommerce stores and marketplaces.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-8">
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h3 class="text-3xl font-bold">Admin System</h3>
+            <p class="text-slate-400 mt-2">Vendor & Product Control Panel</p>
+          </div>
+
+          <button class="px-5 py-3 rounded-xl bg-cyan-400 text-black font-semibold">
+            New Upload
+          </button>
+        </div>
+
+        <div class="space-y-5">
+          <div class="bg-slate-900/60 rounded-2xl p-5 flex justify-between items-center">
+            <div>
+              <h4 class="font-semibold">electronics.csv</h4>
+              <p class="text-sm text-slate-400">2,340 products</p>
+            </div>
+
+            <span class="px-4 py-2 rounded-full bg-green-400/20 text-green-300 text-sm">
+              Success
+            </span>
+          </div>
+
+          <div class="bg-slate-900/60 rounded-2xl p-5 flex justify-between items-center">
+            <div>
+              <h4 class="font-semibold">fashion.csv</h4>
+              <p class="text-sm text-slate-400">4,102 products</p>
+            </div>
+
+            <span class="px-4 py-2 rounded-full bg-cyan-400/20 text-cyan-300 text-sm">
+              Processing
+            </span>
+          </div>
+
+          <div class="bg-slate-900/60 rounded-2xl p-5 flex justify-between items-center">
+            <div>
+              <h4 class="font-semibold">home-items.csv</h4>
+              <p class="text-sm text-slate-400">845 products</p>
+            </div>
+
+            <span class="px-4 py-2 rounded-full bg-red-400/20 text-red-300 text-sm">
+              Failed
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-28 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <div class="text-center mb-20">
+        <h2 class="text-5xl font-bold mb-6">Simple Pricing</h2>
+        <p class="text-slate-400 text-lg">Flexible plans for ecommerce businesses and marketplace vendors.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+
+        <div class="glass rounded-3xl p-10 card-hover">
+          <h3 class="text-3xl font-bold mb-4">Starter</h3>
+          <p class="text-slate-400 mb-8">For small online stores</p>
+
+          <div class="text-5xl font-bold mb-8">$19<span class="text-lg text-slate-400">/mo</span></div>
+
+          <ul class="space-y-4 text-slate-300 mb-10">
+            <li>✓ 1,000 Product Imports</li>
+            <li>✓ CSV Validation</li>
+            <li>✓ Vendor Dashboard</li>
+            <li>✓ Shopify Export</li>
+          </ul>
+
+          <button class="w-full py-4 rounded-2xl bg-white text-black font-bold hover:bg-slate-200 transition">
+            Get Started
+          </button>
+        </div>
+
+        <div class="glass rounded-3xl p-10 border border-cyan-400 glow scale-105">
+          <div class="inline-block px-4 py-2 rounded-full bg-cyan-400 text-black font-semibold mb-6 text-sm">
+            MOST POPULAR
+          </div>
+
+          <h3 class="text-3xl font-bold mb-4">Professional</h3>
+          <p class="text-slate-400 mb-8">For growing ecommerce brands</p>
+
+          <div class="text-5xl font-bold mb-8">$49<span class="text-lg text-slate-400">/mo</span></div>
+
+          <ul class="space-y-4 text-slate-300 mb-10">
+            <li>✓ Unlimited CSV Uploads</li>
+            <li>✓ Bulk Marketplace Publishing</li>
+            <li>✓ WooCommerce Support</li>
+            <li>✓ Analytics Dashboard</li>
+            <li>✓ Supplier Integrations</li>
+          </ul>
+
+          <button class="w-full py-4 rounded-2xl bg-cyan-400 text-black font-bold hover:bg-cyan-300 transition">
+            Start Professional
+          </button>
+        </div>
+
+        <div class="glass rounded-3xl p-10 card-hover">
+          <h3 class="text-3xl font-bold mb-4">Enterprise</h3>
+          <p class="text-slate-400 mb-8">For agencies and marketplaces</p>
+
+          <div class="text-5xl font-bold mb-8">Custom</div>
+
+          <ul class="space-y-4 text-slate-300 mb-10">
+            <li>✓ Multi-Vendor Management</li>
+            <li>✓ API Access</li>
+            <li>✓ Priority Processing</li>
+            <li>✓ Dedicated Support</li>
+            <li>✓ White Label Solutions</li>
+          </ul>
+
+          <button class="w-full py-4 rounded-2xl bg-white text-black font-bold hover:bg-slate-200 transition">
+            Contact Sales
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="border-t border-white/10 py-16 bg-[#050b16]">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-4 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-10 h-10 rounded-xl bg-cyan-400 flex items-center justify-center text-black font-bold text-xl">
+            C
+          </div>
+          <h2 class="text-2xl font-bold">Coastaq.csv</h2>
+        </div>
+
+        <p class="text-slate-400 leading-relaxed">
+          Modern ecommerce marketplace infrastructure powered by CSV automation and vendor product management.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Platform</h3>
+        <ul class="space-y-4 text-slate-400">
+          <li><a href="#" class="hover:text-cyan-300 transition">CSV Imports</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">Marketplace Tools</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">Vendor Dashboard</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">API Access</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Company</h3>
+        <ul class="space-y-4 text-slate-400">
+          <li><a href="#" class="hover:text-cyan-300 transition">About</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">Pricing</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">Documentation</a></li>
+          <li><a href="#" class="hover:text-cyan-300 transition">Support</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Subscribe</h3>
+
+        <div class="flex gap-3 mb-4">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="w-full px-5 py-4 rounded-2xl bg-slate-900 border border-white/10 focus:outline-none focus:border-cyan-400"
+          />
+
+          <button class="px-6 rounded-2xl bg-cyan-400 text-black font-bold hover:bg-cyan-300 transition">
+            Join
+          </button>
+        </div>
+
+        <p class="text-slate-500 text-sm">
+          Get updates about ecommerce automation and marketplace technology.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="border-t border-white/10 mt-14 pt-8 text-center text-slate-500 text-sm">
+      © 2026 Coastaq.csv. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
